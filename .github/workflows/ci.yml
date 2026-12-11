@@ -23,3 +23,5 @@ jobs:
           node-version: ${{ matrix.node }}
       - run: npm test
       - run: npm pack --dry-run
+      - run: for f in examples/*.mjs; do node --check "$f" || exit 1; done
+      - run: npx -y -p typescript@5 tsc --noEmit --strict src/index.d.ts
