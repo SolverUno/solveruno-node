@@ -1,0 +1,44 @@
+{
+  "name": "solveruno",
+  "version": "0.1.0",
+  "description": "Official Node.js SDK for the solver.uno captcha solving API",
+  "keywords": [
+    "captcha",
+    "captcha-solver",
+    "recaptcha",
+    "hcaptcha",
+    "turnstile",
+    "solveruno",
+    "sdk"
+  ],
+  "homepage": "https://solver.uno",
+  "bugs": {
+    "url": "https://github.com/SolverUno/solveruno-node/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SolverUno/solveruno-node.git"
+  },
+  "license": "MIT",
+  "author": "solver.uno",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}
